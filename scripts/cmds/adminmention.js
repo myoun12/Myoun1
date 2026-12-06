@@ -15,8 +15,8 @@ onStart: async function () {},
 onChat: async function ({ event, message, api }) {
 try {
 const adminIDs = [
-"61595489399118",
-"61595057655929"
+"61596566650537",
+""
 ];
 
   if (!event || !event.senderID) return;
